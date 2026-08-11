@@ -1,0 +1,125 @@
+html {
+  font-size: 100%;
+}
+
+body {
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: 1rem;
+  color: #e8ffe8;
+  background-color: #120b24;
+  font-family: monospace;
+  line-height: 1.55;
+}
+
+header,
+main,
+footer {
+  margin-bottom: 2rem;
+}
+
+header {
+  padding-bottom: 1rem;
+  border-bottom: 0.25rem double #70ff8b;
+}
+
+footer {
+  padding-top: 1rem;
+  border-top: 0.25rem double #70ff8b;
+}
+
+nav ul {
+  margin: 1rem 0 0 0;
+  padding: 0;
+}
+
+nav li {
+  display: inline-block;
+  margin: 0 1rem 0.5rem 0;
+}
+
+a {
+  color: #78e8ff;
+  text-decoration: underline;
+}
+
+a:visited {
+  color: #e39cff;
+}
+
+h1,
+h2,
+h3,
+strong {
+  color: #70ff8b;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+}
+
+article,
+section {
+  margin-bottom: 2rem;
+}
+
+figure {
+  margin: 1.5rem 0;
+}
+
+img {
+  width: 100%;
+  max-width: 45rem;
+  height: auto;
+  border: 0.15rem solid #72579b;
+}
+
+.logo {
+  max-width: 34rem;
+  border: 0;
+}
+
+.portrait {
+  max-width: 26rem;
+}
+
+.small-image {
+  max-width: 20rem;
+}
+
+.photo {
+  max-width: 32rem;
+}
+
+.note {
+  padding: 0.75rem;
+  border: 0.15rem dashed #e39cff;
+}
+
+.post-list time {
+  color: #b8b0c8;
+}
+
+.old {
+  color: #b8b0c8;
+  text-decoration: line-through;
+}
+
+@media (max-width: 35rem) {
+  body {
+    margin: 0;
+    padding: 0.75rem;
+  }
+
+  nav li {
+    display: block;
+  }
+}
